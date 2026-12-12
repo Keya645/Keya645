@@ -37,14 +37,14 @@ class KeyaSen:
         self.degree     = "B.Tech CSE (AI & ML)"
         self.hex_name   = "4B 65 79 61 20 53 65 6E"
         self.mission    = [
-            "Build intelligent systems",
-            "Solve healthcare problems with AI",
-            "Bridge research → production"
+              "Build intelligent systems that create real-world impact",
+              "Explore the intersection of AI, ML & software engineering",
+              "Transform innovative research into practical solutions"
         ]
         self.currently  = {
-            "learning"  : "Transformer architectures & LLM fine-tuning",
-            "building"  : "Healthcare AI diagnostics system",
-            "grinding"  : "DSA + System Design for dream offer"
+           "learning": "Advanced DSA, System Design, Deep Learning & LLMs",
+           "building": "Full-Stack Applications, Backend Systems & AI/ML Projects",
+           "grinding": "C++ | Competitive Programming | FAANG Interview Prep"
         }
         
 
