@@ -33,9 +33,8 @@ alt="Hello! I am Keya..."
 class KeyaSen:
     def __init__(self):
         self.name       = "Keya Sen"
-        self.role       = "AI/ML Engineer & Software Developer"
-        self.university = "Techno Bengal Institute of Technology"
-        self.degree     = "B.Tech CSE (AI & ML) — 3rd Year"
+        self.role       = "AI/ML Engineer & Software Developer Engineer"
+        self.degree     = "B.Tech CSE (AI & ML)"
         self.hex_name   = "4B 65 79 61 20 53 65 6E"
         self.mission    = [
             "Build intelligent systems",
@@ -170,7 +169,7 @@ class KeyaSen:
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/◈_PORTFOLIO-0D1117?style=for-the-badge&logoColor=white)](https://keyaa.onrender.com/)
+[![Portfolio](https://img.shields.io/badge/◈_PORTFOLIO-0D1117?style=for-the-badge&logoColor=white)](https://about-me-eta-steel.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/◈_LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/keya-sen-475972284/)
 [![Gmail](https://img.shields.io/badge/◈_EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=D14836)](mailto:senkeya2005@gmail.com)
 
