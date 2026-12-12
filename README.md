@@ -1,7 +1,7 @@
 <div>
 <p align="center">
   <img 
-    src="https://github.com/Keya645/Keya645/blob/main/keya-sen-2026%20(2).png?raw=true"
+    src="https://github.com/Keya645/Keya645/blob/main/Anierin.png?raw=true"
     alt="Keya Sen AI ML Engineer Banner"
     width="100%"
   />
