@@ -59,22 +59,22 @@ class KeyaSen:
 
 ```
 ╔══════════════════════════════════╗
-║  NEURAL NET: ONLINE              ║
-║  CAFFEINE LEVEL: ████████░░ 80%  ║
-║  BUG COUNT: Decreasing...        ║
-║  DEPLOY FREQ: Daily              ║
+   NEURAL NET: ONLINE              
+   CAFFEINE LEVEL: ████████░░ 80%  
+   BUG COUNT: Decreasing...        
+   DEPLOY FREQ: Daily              
 ╠══════════════════════════════════╣
-║  OPEN TO:                        ║
-║  ✦ Research Internships          ║ 
-║  ✦ SDE / MLOps Roles             ║
-║  ✦ Open Source Contributions     ║
-║  ✦ Hackathon Collabs             ║
+  OPEN TO:                        
+   ✦ Research Internships          
+   ✦ SDE / AI/ML Roles             
+   ✦ Open Source Contributions     
+   ✦ Hackathon Collabs             
 ╠══════════════════════════════════╣
-║  FOCUS DOMAINS:                  ║
-║  ◈ Healthcare AI                 ║
-║  ◈ Computer Vision               ║
-║  ◈ NLP / LLMs                    ║
-║  ◈ Edge AI & Deployment          ║
+   FOCUS DOMAINS:                  
+   ◈ Generative AI & ML                 
+   ◈ Data Science               
+   ◈ Backend                   
+   ◈ Frontend          
 ╚══════════════════════════════════╝
 ```
 
