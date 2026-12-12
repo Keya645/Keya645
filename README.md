@@ -151,18 +151,6 @@ class KeyaSen:
 <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Keya645&layout=compact&theme=transparent&hide_border=true&border_radius=0&langs_count=8&hide=jupyter%20notebook&title_color=a855f7&text_color=c9d1d9&bg_color=0d1117" height="175"/>
 </div>
 
-<div align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Keya645&theme=transparent&hide_border=true&border_radius=0&ring=a855f7&fire=ec4899&currStreakLabel=a855f7&sideLabels=c9d1d9&dates=8b949e&stroke=30363d&background=0d1117" height="185"/>
-</div>
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Keya645&theme=radical&no-bg=true&no-frame=true&margin-w=8&margin-h=8&row=1&column=7"/>
-</div>
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Keya645&theme=react-dark&hide_border=true&radius=0&area=true&area_color=a855f7&line=a855f7&point=ec4899" width="100%"/>
-</div>
-
 ---
 
 ##  CONNECT — Let's Build the Future
