@@ -148,7 +148,6 @@ class KeyaSen:
 ##  GITHUB INTELLIGENCE DASHBOARD
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Keya645&show_icons=true&theme=transparent&hide_border=true&border_radius=0&include_all_commits=true&count_private=true&title_color=a855f7&icon_color=ec4899&text_color=c9d1d9&ring_color=a855f7&bg_color=0d1117" height="175"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Keya645&layout=compact&theme=transparent&hide_border=true&border_radius=0&langs_count=8&hide=jupyter%20notebook&title_color=a855f7&text_color=c9d1d9&bg_color=0d1117" height="175"/>
 </div>
 
